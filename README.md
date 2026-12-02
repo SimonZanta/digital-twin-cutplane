@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/cut.png" alt="Robotic arm cut in half, with hatched cut surfaces" width="100%">
+  <img src="docs/images/cut.png" alt="Robotic arm cut in half, with hatched cut surfaces" width="600">
 </p>
 
 ## How it works
