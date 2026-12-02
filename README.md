@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/cut.png" alt="Robotic arm cut in half, with hatched cut surfaces" width="600">
+  <img src="docs/images/screenshots/full-vs-cut.gif" alt="The robotic arm whole on one side of a divider and cut with hatched surfaces on the other" width="100%">
 </p>
 
 ## How it works
